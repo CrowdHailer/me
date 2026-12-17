@@ -2,6 +2,8 @@
 layout: article
 title: 8 years with Gleam
 abstract: Two more years of Gleam and it's going great.
+share_image: /2026-12-17/8-years-with-gleam/coasters.jpg
+share_alt: A stack of the laser engraved coasters we gave away at the first Gleam Gathering.
 ---
 
 Absurdly it is over two years since I wrote ["6 years with Gleam"](/2024-10-04/6-years-with-gleam/).
