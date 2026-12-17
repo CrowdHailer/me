@@ -55,7 +55,7 @@ That is exactly what [happened](https://survey.stackoverflow.co/2025/technology#
 
 Why not number 1?
 Well people really do love Rust.
-My opinion is Rust is the best language where you care about bytes on the machine and Gleam is the best when you can afford not to.
+My opinion is that Rust is the best language where you care about bytes on the machine and Gleam is the best when you can afford not to.
 Because of that the two complement each other very well.
 All in all I'm happy Gleam is sharing the top of the table with Rust.
 
@@ -79,7 +79,7 @@ EYG could be the best scripting language, but this is the subject for [another p
 
 ## Gathering in 2027
 
-We will do another gathering on the 27th of February.
+We will do another Gathering on the 27th of February.
 The venue is larger and in London.
 
 We have 7 lovely speakers announced, with one more to reveal.
